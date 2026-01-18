@@ -1,0 +1,285 @@
+@import url(font.css);
+
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Raleway-Regular";
+
+}
+
+.container{
+    width: 1110px;
+    padding: 0;
+    margin: 0 auto;
+/* border: 2px solid red; */
+}
+
+.nav{
+    background: black;
+    /* border: 1px solid white; */
+    /* padding: 8px 0; */
+    /* display: block; */
+}
+
+.nav__content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+    color: white;
+    /* border: 1px solid white; */
+    
+}
+
+.nav__content-left{
+    display: flex;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.left__title{
+    font-family: "Roboto-Regular";
+    padding-left: 5px;
+}
+
+.nav__content-right{
+    display: flex;
+    column-gap: 20px;
+}
+
+.right__link{
+    color: white;
+    font-family: "Roboto-Regular";
+    display: block;
+
+}
+
+.nav2{
+    display: flex;
+    justify-content: space-between;
+    /* padding: 6px 0; */
+    align-items: center;
+}
+
+.nav2__list{
+    display: flex;
+    /* column-gap: 30px; */
+}
+
+.nav2__list-item{
+    font-size: 18px;
+    color: white;
+    font-family: "Raleway-Regular";
+    padding: 22px 28px;
+    display: block;
+}
+
+.nav2__list-item:hover{
+    background: #69CF17BF;
+
+}
+
+.header{
+    background: url(../img/header.bg.jpg) no-repeat center/cover;
+    height: 100vh;
+}
+
+.header__content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+    color: white;
+    /* height: 100%; */
+}
+
+.header__content-title{
+    padding: 167px 0 18px;
+    font-family: "Raleway-Black";
+    color: #69CF17;
+    font-size: 72px;
+}
+
+.header__content-subtitle{
+    font-size: 36px;
+    line-height: 17px;
+    color: #69CF17;
+
+}
+
+.header__content-item{
+    font-size: 18px;
+    line-height: 24px;
+    padding: 18px 0 30px;
+}
+
+.header__box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__box-price{
+    padding: 33px 76px;
+    color: white;
+    background: #69CF1780;
+    font-size: 50px;
+    line-height: 25px;
+    font-family: "Raleway-Light";
+
+}
+
+.btn{
+    padding: 16px 70px;
+    font-size: 18px;
+    background: linear-gradient(90deg, #69CF17 0%, #417D11 100%);
+    color: white;
+    border-radius: 6px;
+}
+
+.box{
+    background: #000;
+    height: 50px;
+    width: 100%;
+}
+
+.menu{
+    background: #292929;
+
+}
+
+.menu__ul{
+    display: flex;
+    column-gap: 30px;
+    margin-left: 21px;
+    color: white;
+}
+
+.menu__ul-list{
+    color: white;
+    font-size: 18px;
+    line-height: 24px;
+    padding: 20px 0;
+    /* display: block; */
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.menu__ul-list::before{
+    content: " ";
+    width: 0;
+    height: 3px;
+    position: absolute;
+    background: white;
+    bottom: 0;
+    transition: 0.5s;
+}
+
+.menu__ul-list:hover::before{
+    width: 100%;
+}
+
+.cards{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    background: #393636;
+    padding: 30px;
+    justify-content: space-between;
+
+}
+
+
+
+.cards__card{
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    background: #0C0C0C;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+
+.cards__card-img{
+    display: inline-block;
+    width: 100%;
+}
+
+.cards__card-subtitle{
+    padding: 15px 0;
+    font-size: 19px;
+    line-height: 15px;
+    color: white;
+    padding-left: none;
+}
+
+.cards__card-item{
+    width: 338px;
+    font-size: 19px;
+    line-height: 25px;
+    color: white;
+    height: 124px;
+}
+
+.title{
+    text-align: center;
+    padding: 20px 0;
+    /* display: flex;
+    justify-content: center; */
+    color: #69CF17;
+    font-size: 50px;
+    line-height: 40px;
+    font-family: "Raleway-Bold";
+    
+}
+
+.footer{
+    background: linear-gradient(180deg, #100101 0%, rgba(115, 252, 3, 0.5) 100%);
+
+}
+
+.footer__content{
+    padding: 42px 0 80px;
+}
+
+.footer__content-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__top-phone{
+    font-family: "ROBOTA-Bold";
+    font-size: 21px;
+    color: white;
+}
+
+.ul__list{
+    padding-top: 92px;
+    display: flex;
+    justify-content: center;
+    column-gap: 20px;
+}
+
+.footer__top-link{
+    color: white;
+    font-size: 20px;
+}
+
+.footer__bottom{
+    display: flex;
+    justify-content: center;
+    padding: 20px 0;
+    background: #1A3406;
+    color: white;
+}
+
+
+
+
+
+
